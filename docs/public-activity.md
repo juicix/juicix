@@ -1,6 +1,6 @@
 # Public commit activity
 
-Daily GitHub commits from 2025-12-20 to 2026-12-19 (UTC).
+Daily GitHub commits from 2025-12-21 to 2026-12-20 (UTC).
 
 | Month | Commits | Active days |
 | --- | ---: | ---: |
